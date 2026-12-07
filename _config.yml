@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Linyang Li 李林阳"
   avatar           : "lyli.png"
-  bio              : "Fudan University & Shanghai AI Lab"
+  bio              : "Founder & CEO, NovaSilicon · Shanghai AI Lab"
   location         : "Shanghai, China"
-  employer         :
+  employer         : "NovaSilicon (芯星元)"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?hl=zh-TW&user=T6eEqcMAAAAJ&view_op=list_works&sortby=pubdate"
   email            : "lilinyang@pjlab.org.cn"

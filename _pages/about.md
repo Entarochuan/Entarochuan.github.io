@@ -18,14 +18,15 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 
-Hi, I'm a research scientist at [Shanghai AI Lab](https://www.shlab.org.cn/), working on AI4Science with LLM reasoning technique.
+Hi, I'm the founder and CEO of **NovaSilicon (芯星元)**, an AI-native chip design company in Shanghai. We build super-intelligent systems that take a chip specification and carry the design all the way to a manufacturable layout — starting from analog design and digital backend implementation.
 
-I'm also a postdoctoral researcher at [CUHK IAIRI](https://iairi.cuhk.edu.hk/) with [Prof. Dahua Lin](http://dahua.site/).
+I'm also a research scientist at [Shanghai AI Lab](https://www.shlab.org.cn/), working on AI4Science with LLM reasoning technique.
 
+I'm a postdoctoral researcher at [CUHK IAIRI](https://iairi.cuhk.edu.hk/) with [Prof. Dahua Lin](http://dahua.site/).
 I earned my bachelor's degree in Fudan University and got my PHD in Fudan University advised by [Prof. Xipeng Qiu](https://xpqiu.github.io/).
 
 Currently, I'm leading an agile team working on Expert-level tasks that current LLMs still fail to solve. 
-We are recently working on AI4EDA topic based on [InternBootcamp](https://arxiv.org/pdf/2508.08636). 
+We started from the AI4EDA topic on top of [InternBootcamp](https://arxiv.org/pdf/2508.08636), and are now turning it into a design organization that works on real chips. 
 
 InternBootcamp is a core component of the [SAGE Framework](https://www.shlab.org.cn/news/5444221) proposed by [Prof. Bowen Zhou](https://scholar.google.com/citations?user=h3Nsz6YAAAAJ&hl=en).
 
@@ -33,6 +34,10 @@ InternBootcamp is a core component of the [SAGE Framework](https://www.shlab.org
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 NovaSilicon closes a nearly RMB 100M Pre-A+ round led by Shunwei Capital, with GGV Capital and Matrix Partners China joining — our third round in five months.
+- *2026.08*: &nbsp; Our paper *Agent-Orchestration in Autonomous Chip Design* is released [Arxiv Preprint](https://arxiv.org/abs/2608.14035), together with a new round led by SenseTime Guoxiang Capital.
+- *2026.07*: &nbsp; NovaSilicon announces its first funding round, led by 5Y Capital (五源资本).
+- *2026.06*: &nbsp; I found **NovaSilicon (芯星元)** in Zhangjiang, Shanghai, with two co-founders who bring 20+ years of chip mass-production experience.
 - *2026.01*: &nbsp; Our paper working on AI4EDA, TL-GRPO is released [Arxiv Preprint](https://arxiv.org/pdf/2601.16480).
 - *2025.09*: &nbsp;🎉🎉 Our paper Mixing Expert Knowledge is accepted by [NIPS 2025](https://neurips.cc/).
 - *2025.08*: &nbsp;🎉🎉 Our paper UnitCoder is accepted by [EMNLP 2025](https://2025.emnlp.org/).
@@ -40,11 +45,43 @@ InternBootcamp is a core component of the [SAGE Framework](https://www.shlab.org
 - *2025.04*: We release [**InternThinker Go**](https://intern.openxlab.org.cn/internthinker/go-game/), the **first** general LLM with expert level Go performance. 
 - *2025.04*: We release [**InternBootCamp**](https://github.com/InternLM/InternBootcamp), a library of bootcamp environments for training LRMs. 
 
+# 🏢 NovaSilicon (芯星元)
+
+<span class='anchor' id='novasilicon'></span>
+
+I founded NovaSilicon in June 2026 in Zhangjiang, Shanghai. The company rests on one bet: **chip design is among the first engineering domains where AI can improve itself**, because its verification is deterministic — DRC, LVS and timing sign-off act as an automatic grader for every attempt. That is what makes recursive self-improvement (RSI) commercially meaningful here rather than a thought experiment.
+
+Three ideas shape what we build:
+
+- **Boundary-aware super intelligence.** We model the flow, the executable actions, the physical rules and the engineering constraints of chip design into a standardized environment the model can act in, and let simulation judge every candidate. AI is not a layer on top of an EDA tool; it explores inside modeled physical boundaries.
+- **AI organization, not a single agent.** A chip is not designed by one agent. The design team itself is modeled as an organization of specialized agents — architecture, analog design, analog layout, digital backend, verification, design-space optimization — that plan, hand off, compete and learn from simulation feedback. Humans move from *in the loop* to *on the loop*: setting goals and supervising the system.
+- **Reasoning over search.** Instead of enumerating the design space, the system first understands what the circuit is doing and where it is fragile, then decides the implementation and validates it against simulation.
+
+Two systems carry this today, both running on projects with customers:
+
+- **Vega (织女星)** — analog design and layout platform. From a spec, it selects the topology, sizes devices, generates the netlist, simulates, and repairs its own DRC violations, producing DRC-clean layout for blocks such as comparators, OTAs, LDOs and bandgap references without manual editing. We are using Vega to build interface IP, with tape-out expected in Q2–Q3 2027.
+- **Sirius (天狼星)** — digital backend platform covering floorplan, placement and routing optimization, clock-tree design, physical verification and timing optimization. Floorplan models how an engineer actually thinks — pin access, macro orientation, timing-versus-physics trade-offs, greedy and backtracking moves — instead of only modeling the workflow. In customer projects, backend design cycles have come down from about 3.5 months to 1.5–2 months.
+
+The team is now 30+, split roughly evenly between AI algorithm engineers and chip design engineers, and several Super Intelligence systems have been deployed across different stages of the design flow, with RMB 10M-scale backend design orders from a leading domestic chip team.
+
 # 📝 Publications 
 
 A Full list is at [Google Scholar](https://scholar.google.com/citations?hl=zh-TW&user=T6eEqcMAAAAJ&view_op=list_works&sortby=pubdate).
 
 ## Recent Papers
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[Agent-Orchestration in Autonomous Chip Design](https://arxiv.org/abs/2608.14035)
+
+Linyang Li
+
+arXiv:2608.14035, 2026
+
+Formulates chip design super-intelligence as a large-scale *AI organization*, and lays out the construction of boundary-aware super intelligence: model the physical boundaries, let agents explore along human thinking directions, and use simulation as the only judge. The methodology behind NovaSilicon's Vega and Sirius systems.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NIPS, 2025</div><img src='images/paper_imgs/Mixing_Expert_Knowledge.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -130,6 +167,11 @@ Huaiyuan Ying, Shuo Zhang, Linyang Li, Zhejian Zhou, Yunfan Shao, Zhaoye Fei, Yi
 <!-- # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
+
+# 💼 Experience
+- *2026.06 - now*, Founder & CEO, **NovaSilicon (芯星元)**, Shanghai. AI-native chip design: Vega (analog) and Sirius (digital backend).
+- *2024.07 - now*, Research Scientist, [Shanghai AI Lab](https://www.shlab.org.cn/), Shanghai. LLM reasoning, AI4Science, AI for chip design.
+- *2024.07 - now*, Postdoctoral Researcher, [CUHK IAIRI](https://iairi.cuhk.edu.hk/), Hong Kong.
 
 # 💻 Internships
 - *2023.5 - 2024.6*, Shanghai AI Lab, [InternLM Team](https://github.com/InternLM), China.
